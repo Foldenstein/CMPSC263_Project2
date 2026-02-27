@@ -1,0 +1,27 @@
+.menu-soup {
+    background-color: lightgreen;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 100px;
+}
+
+.menu-meat {
+    background-color: tomato;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.menu-seafood {
+    background-color: lightblue;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 100px;
+}
+
+img {
+    width: 20%;
+    height: auto;
+    margin-top: 10px;
+}
