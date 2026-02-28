@@ -18,9 +18,10 @@ function ReviewPage() {
     return (
     <div className='menu-page'>
         <h1>Soup Base</h1>
+        <p>ajfwiof</p>
         <div className='menu-soup'>
             {soups.map(soup => (
-                <div className='soup'>
+                <div className='menu-item'>
                     <img src={soup.img} alt='work in progress'/>
                     <h2>{soup.name}</h2>
                 </div>
@@ -29,7 +30,7 @@ function ReviewPage() {
         <h1>Meat Options</h1>
         <div className='menu-meat'>
             {meats.map(meat => (
-                <div className='meat'>
+                <div className='menu-item'>
                     <img src={meat.img} alt='work in progress'/>
                     <h2>{meat.name}</h2>
                 </div>
@@ -38,7 +39,7 @@ function ReviewPage() {
         <h1>Seafood Options</h1>
         <div className='menu-seafood'>
             {seafood.map(seafood => (
-                <div clasName='seafoods'>
+                <div className='menu-item'>
                     <img src={seafood.img} alt='work in progress'/>
                     <h2>{seafood.name}</h2>
                 </div>
