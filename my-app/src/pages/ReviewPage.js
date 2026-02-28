@@ -1,20 +1,20 @@
 import './ReviewPage.css';
 
 function ReviewPage() {
-    const soups = [{name: 'Herbal Soup', img: './herbalsoup.jpg'}, 
-        {name: 'Mushroom Soup', img: './mushroomsoup.jpg'}, 
-        {name: 'Pork Bone Soup', img: './porkbonesoup.jpg'}, 
-        {name: 'Tomato Soup', img: './tomatosoup.jpg'}, 
-        {name: 'Tom Yum Soup', img: './tomyumsoup.jpg'}, 
-        {name: 'Sichuan Spicy Soup', img: './spicysoup.jpg'}];
-    const meats = [{name: 'Beef', img: './beef.jpg'}, 
-        {name: 'Lamb', img: './lamb.png'}, 
-        {name: 'Chicken', img: './chicken.jpg'}, 
-        {name: 'Pork Belly', img: './porkbelly.jpg'}];
-    const seafood = [{name: 'Shrimp', img: './shrimp.jpg'}, 
-        {name: 'Crabstick', img: './crabstick.jpg'}, 
-        {name: 'Squid', img: 'squid.jpg'}, 
-        {name: 'Blue Live Crab', img: './crab.jpg'}];
+    const soups = [{name: 'Herbal Soup', img: './picture/herbalsoup.jpg'}, 
+        {name: 'Mushroom Soup', img: './picture/mushroomsoup.jpg'}, 
+        {name: 'Pork Bone Soup', img: './picture/porkbonesoup.jpg'}, 
+        {name: 'Tomato Soup', img: './picture/tomatosoup.jpg'}, 
+        {name: 'Tom Yum Soup', img: './picture/tomyumsoup.jpg'}, 
+        {name: 'Sichuan Spicy Soup', img: './picture/spicysoup.jpg'}];
+    const meats = [{name: 'Beef', img: './picture/beef.jpg'}, 
+        {name: 'Lamb', img: './picture/lamb.png'}, 
+        {name: 'Chicken', img: './picture/chicken.jpg'}, 
+        {name: 'Pork Belly', img: './picture/porkbelly.jpg'}];
+    const seafood = [{name: 'Shrimp', img: './picture/shrimp.jpg'}, 
+        {name: 'Crabstick', img: './picture/crabstick.jpg'}, 
+        {name: 'Squid', img: './picture/squid.jpg'}, 
+        {name: 'Blue Live Crab', img: './picture/crab.jpg'}];
     return (
     <div className='menu-page'>
         <h1>Soup Base</h1>

@@ -1,26 +1,27 @@
 .Hotpot_photo {
-    display: block;
-    margin: auto;
-    width: 50%;
+    width: 20%;
     border: solid;
 }
 
 .Content {
-    border: 2px dashed;
-    margin-top: 2%;
-    padding-left: 2%;
-    background-color: aqua;
+    margin-top: 1%;
+ 
 }
 
-.location {
-    text-align: center;
+.main {
+    display: flex;
+    gap: 30px;
 }
 
-ul {
+.map {
+    height: 180px;
+}
+
+.location ul {
     list-style: none;
     padding: 0px;
 }
 
-li {
+.location li {
     margin: 10px;
 }
