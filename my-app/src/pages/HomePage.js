@@ -1,7 +1,6 @@
 import './HomePage.css';
-import { MapContainer } from 'react-leaflet/MapContainer'
-import { TileLayer } from 'react-leaflet/TileLayer'
-import { useMap } from 'react-leaflet/hooks'
+import "leaflet/dist/leaflet.css"
+import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 
 function HomePage() {
     return (
@@ -18,15 +17,16 @@ function HomePage() {
                         of the cooked ingredients.</p>
                 </div>
             </div>
-            <div className='location'>
-                <h2>Location & Hours</h2>
-                <h3>Address</h3>
-                <p>1002 Arch St</p>
-                <p>Philadelphia, PA 19107</p>
-                <h3>Phone</h3>
-                <p>(215) 928-8838</p>
-                <h3>Hours</h3>
-                <ul>
+            <div className='second'>
+                <div className='location'>
+                    <h2>Location & Hours</h2>
+                    <h3>Address</h3>
+                    <p>1002 Arch St</p>
+                    <p>Philadelphia, PA 19107</p>
+                    <h3>Phone</h3>
+                    <p>(215) 928-8838</p>
+                    <h3>Hours</h3>
+                    <ul>
                     <li>Saturday: 12 PM - 12 AM</li>
                     <li>Sunday: 12 PM - 11 PM</li>
                     <li>Monday: 12 PM - 11 PM</li>
@@ -34,10 +34,21 @@ function HomePage() {
                     <li>Wednesday: Closed</li>
                     <li>Thursday: 12 PM - 11 PM</li>
                     <li>Friday: 12 PM - 12 AM</li>
-                </ul>
-            </div>
-            <div className='map'>
-                
+                    </ul>
+                </div>
+                <div className='map'>
+                    <MapContainer center={[39.953481864172055, -75.15662647180234]} zoom={20} scrollWheelZoom={false} style={{ height: '500px', width: '100%' }}>
+                    <TileLayer
+                        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+                        url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+                    />
+                    <Marker position={[39.953481864172055, -75.15662647180234]}>
+                        <Popup>
+                        Seafood Hotpot <br /> 
+                        </Popup>
+                    </Marker>
+                    </MapContainer>
+                </div>
             </div>
         </div>
     );

@@ -13,10 +13,6 @@
     gap: 30px;
 }
 
-.map {
-    height: 180px;
-}
-
 .location ul {
     list-style: none;
     padding: 0px;
@@ -24,4 +20,14 @@
 
 .location li {
     margin: 10px;
+}
+
+.second {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.map {
+    flex: 2 1 400px;
 }
