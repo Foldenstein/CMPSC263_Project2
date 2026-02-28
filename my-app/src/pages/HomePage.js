@@ -3,7 +3,7 @@ import './HomePage.css';
 function HomePage() {
     return (
         <div>
-            <h1 align="center">Welcome to the Hotpot Website!</h1>
+            <h1 align="center">Welcome to Seafood Hotpot</h1>
             <img src='./homehotpot.jpg' alt='hotpot' className="Hotpot_photo"/>
             <div className='Content'>
                 <h2>What is Hotpot?</h2>
@@ -12,6 +12,24 @@ function HomePage() {
                     chopsticks or tongs to handle the ingredients. The food would absorb the flavor of the soup and you can take 
                     them out once it's done cooking. There are additional dipping sauces and condiments available to enhance the flavor 
                     of the cooked ingredients.</p>
+            </div>
+            <div className='location'>
+                <h2>Location & Hours</h2>
+                <h3>Address</h3>
+                <p>1002 Arch St</p>
+                <p>Philadelphia, PA 19107</p>
+                <h3>Phone</h3>
+                <p>(215) 928-8838</p>
+                <h3>Hours</h3>
+                <ul>
+                    <li>Saturday: 12 PM - 12 AM</li>
+                    <li>Sunday: 12 PM - 11 PM</li>
+                    <li>Monday: 12 PM - 11 PM</li>
+                    <li>Tuesday: 12 PM - 11 PM</li>
+                    <li>Wednesday: Closed</li>
+                    <li>Thursday: 12 PM - 11 PM</li>
+                    <li>Friday: 12 PM - 12 AM</li>
+                </ul>
             </div>
         </div>
     );
