@@ -29,5 +29,10 @@
 }
 
 .map {
-    flex: 2 1 400px;
+    margin-top: 50px;
+    flex: 100px;
+}
+
+.leaflet {
+    border: solid;
 }

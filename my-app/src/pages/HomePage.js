@@ -2,6 +2,22 @@ import './HomePage.css';
 import "leaflet/dist/leaflet.css"
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 
+/* https://stackoverflow.com/questions/49441600/react-leaflet-marker-files-not-found */
+import L from "leaflet";
+
+import icon from 'leaflet/dist/images/marker-icon.png';
+import iconShadow from 'leaflet/dist/images/marker-shadow.png';
+
+let DefaultIcon = L.icon({
+    iconUrl: icon,
+    shadowUrl: iconShadow,
+    iconSize:     [25, 41], // size of the icon
+    iconAnchor:   [1, -34], // point of the icon which will correspond to marker's location
+    popupAnchor:  [13, 41] // point from which the popup should open relative to the iconAnchor
+});
+
+L.Marker.prototype.options.icon = DefaultIcon;
+
 function HomePage() {
     return (
         <div>
@@ -37,7 +53,7 @@ function HomePage() {
                     </ul>
                 </div>
                 <div className='map'>
-                    <MapContainer center={[39.953481864172055, -75.15662647180234]} zoom={20} scrollWheelZoom={false} style={{ height: '500px', width: '100%' }}>
+                    <MapContainer className='leaflet' center={[39.953481864172055, -75.15662647180234]} zoom={20} scrollWheelZoom={false} style={{ height: '500px', width: '100%' }}>
                     <TileLayer
                         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
                         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
