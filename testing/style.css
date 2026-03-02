@@ -1,0 +1,25 @@
+#container {
+    background-color: aqua;
+    display: flex;
+
+    height: 500px;
+    justify-content: space-around;
+    align-items: end;
+}
+
+.pa {
+    height: 100px;
+    width: 100px;
+
+    padding: 10px;
+
+    border: 10px, black, solid;
+    border-radius: 20px;
+
+    margin: 10px;
+
+    color: red;
+    font-weight: bold;
+
+    background-color: blue;
+}
