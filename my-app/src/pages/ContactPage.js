@@ -31,7 +31,7 @@ function ContactPage() {
         </form>
       </div>
     </div>
-  );
+  )
 }
 
 export default ContactPage;

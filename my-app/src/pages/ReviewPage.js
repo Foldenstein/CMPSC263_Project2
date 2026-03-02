@@ -16,37 +16,39 @@ function ReviewPage() {
         {name: 'Squid', img: './picture/squid.jpg'}, 
         {name: 'Blue Live Crab', img: './picture/crab.jpg'}];
     return (
-    <div className='menu-page'>
-        <h1>Soup Base</h1>
-        <p>ajfwiof</p>
-        <div className='menu-soup'>
-            {soups.map(soup => (
-                <div className='menu-item'>
-                    <img src={soup.img} alt='work in progress'/>
-                    <h2>{soup.name}</h2>
-                </div>
-            ))}
+        <div className='menu-page'>
+            <h1>Soup Base</h1>
+            <p>Important to know what type of soup base to choose from for hot pot. It's what you will cook your food in.</p>
+            <div className='menu-soup'>
+                {soups.map(soup => (
+                    <div className='menu-item'>
+                        <img src={soup.img} alt='work in progress'/>
+                        <h2>{soup.name}</h2>
+                    </div>
+                ))}
+            </div>
+            <h1>Meat Options</h1>
+            <p>Thinly sliced for quick cooking. The meat absorb the flavor of the hot pot.</p>
+            <div className='menu-meat'>
+                {meats.map(meat => (
+                    <div className='menu-item'>
+                        <img src={meat.img} alt='work in progress'/>
+                        <h2>{meat.name}</h2>
+                    </div>
+                ))}
+            </div>
+            <h1>Seafood Options</h1>
+            <p>Fresh from the market. The seafood cooks quickky and absorb the flavor of the hot pot.</p>
+            <div className='menu-seafood'>
+                {seafood.map(seafood => (
+                    <div className='menu-item'>
+                        <img src={seafood.img} alt='work in progress'/>
+                        <h2>{seafood.name}</h2>
+                    </div>
+                ))}
+            </div>
         </div>
-        <h1>Meat Options</h1>
-        <div className='menu-meat'>
-            {meats.map(meat => (
-                <div className='menu-item'>
-                    <img src={meat.img} alt='work in progress'/>
-                    <h2>{meat.name}</h2>
-                </div>
-            ))}
-        </div>
-        <h1>Seafood Options</h1>
-        <div className='menu-seafood'>
-            {seafood.map(seafood => (
-                <div className='menu-item'>
-                    <img src={seafood.img} alt='work in progress'/>
-                    <h2>{seafood.name}</h2>
-                </div>
-            ))}
-        </div>
-    </div>
-    );
+    )
 }
 
 export default ReviewPage;
